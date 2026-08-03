@@ -8,7 +8,7 @@ That constraint drives a lot of my decisions — content modelled as `{ en, ar }
 translation files bolted on late, logical CSS properties instead of `left`/`right`, and both
 languages emitted as real crawlable URLs rather than a client-side text swap.
 
-**Portfolio:** [portfolio-yazan19.vercel.app](https://portfolio-yazan19.vercel.app)
+**Portfolio:** [yazanalrefaai.com](https://www.yazanalrefaai.com/en/)
 
 ---
 
@@ -67,5 +67,6 @@ non-technical staff. SQLite by choice, so there is no database server to maintai
 
 ## Reach me
 
+- **Portfolio** — [yazanalrefaai.com](https://www.yazanalrefaai.com/en/)
 - **Email** — [alrefaai37@gmail.com](mailto:alrefaai37@gmail.com)
-- **Portfolio** — [portfolio-yazan19.vercel.app](https://portfolio-yazan19.vercel.app)
+- **Location** — Damascus, Syria
